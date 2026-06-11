@@ -50,3 +50,15 @@ The model successfully groups customers into multiple segments based on annual i
 ## Author
 
 Maheshwari
+
+
+
+## Project Output
+
+### Elbow Method
+
+![Elbow Method](elbow_method.png)
+
+### Customer Segments
+
+![Customer Segments](customer_clusters.png)
